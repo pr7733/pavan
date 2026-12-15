@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://pavan-seo-lab.vercel.app/sitemap.xml
